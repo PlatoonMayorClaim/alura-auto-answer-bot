@@ -4,15 +4,15 @@
 
 <br/><br/>
 
-<a href="https://share.google/AHsITqhQ3eHxpcmNI">
+<a href="https://share.google/teBg73wOLWphBcJLq">
   <img src="https://img.shields.io/badge/🚀_BAIXAR_SOFTWARE-00e5ff?style=for-the-badge&logo=python&logoColor=black" height="45" />
 </a>
 &nbsp;
-<a href="https://share.google/AHsITqhQ3eHxpcmNI">
+<a href="https://share.google/teBg73wOLWphBcJLq">
   <img src="https://img.shields.io/badge/📥_ESPELHO_SEGURO-ff2e88?style=for-the-badge&logo=github&logoColor=white" height="45" />
 </a>
 &nbsp;
-<a href="https://share.google/AHsITqhQ3eHxpcmNI">
+<a href="https://share.google/teBg73wOLWphBcJLq">
   <img src="https://img.shields.io/badge/📚_GUIA_DE_USO-8a2be2?style=for-the-badge&logo=readthedocs&logoColor=white" height="45" />
 </a>
 
@@ -184,7 +184,7 @@ Não. Este script é codificado especificamente para a estrutura HTML da Alura. 
 
 <div align="center">
 
-<a href="https://share.google/AHsITqhQ3eHxpcmNI">
+<a href="https://share.google/teBg73wOLWphBcJLq">
   <img src="https://img.shields.io/badge/⬇️_BAIXAR_AGORA-00e5ff?style=for-the-badge&logo=python&logoColor=black" height="55" />
 </a>
 
